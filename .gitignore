@@ -1,0 +1,10 @@
+build/
+vendor/
+assets/models/
+assets/voices/
+*.o
+*.a
+*.gguf
+*.onnx
+.vscode/
+.cache/
